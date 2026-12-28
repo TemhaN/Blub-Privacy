@@ -1,0 +1,27 @@
+Blub.io Privacy Policy
+Multiply Studios
+Last updated: December 28, 2026
+
+1. About Blub.io
+Blub.io is a single-player game with computer-controlled opponents. It does not require a separate account, name, email address, phone number, or registration. This policy describes the app's present behavior and the optional online features planned for a future release.
+
+2. Local game data
+Campaign progress, coins, crystals, unlocked skins, scores, daily rewards and settings are stored locally on your device. The game uses these records to restore your progress. A diagnostic screen may show your device model, graphics hardware, app/system version and performance metrics. Diagnostics are copied to the clipboard only if you request it; we do not automatically send them to Multiply Studios. The current version does not include an analytics SDK or cloud save service.
+
+3. Optional advertisements (planned)
+We plan to offer optional rewarded ads, such as doubling a match reward or claiming a daily reward. Rewarded advertising will be initiated by the player. The current version contains no advertising network: a test-only simulation demonstrates the feature without loading ads or sharing data with advertisers. When a real ad SDK is activated, its provider may process information such as an advertising or app-instance identifier (where permitted), IP address, approximate location derived from IP, device/app information, ad interactions, and diagnostics for ad delivery, measurement, fraud prevention and security. We will identify the provider and update this policy and the Google Play Data safety declaration before enabling real ads. We will request consent when required and configure the SDK appropriately for the declared audience, including children or users of unknown age where applicable. You can continue playing without watching an optional rewarded advertisement.
+
+4. In-app purchases (planned)
+Optional purchases of virtual coins or crystals are planned through Google Play Billing. No real purchases are available in the current version; displayed package prices are illustrative. When billing is enabled, Google Play will process the payments and provide transaction information necessary to deliver, verify and restore eligible purchases. Multiply Studios will not receive your full payment-card number. Payment processing is subject to Google Play and Google's own privacy policy. Actual localized prices will be shown before a purchase.
+
+5. Data retention and controls
+Local game data remains on your device until you clear app data or uninstall the app. Android may restore data from its own backup if permitted by your device settings. You can export a local progress backup to the clipboard, restore it, or reset progress from Settings. A backup contains game data/settings, not account credentials; the app does not upload it to a server. If you choose to share it through another app, that app's policy applies. We do not operate a separate Blub.io account database in the current version.
+
+6. Notifications
+If your version includes local reminders, notifications are optional. The game may request Android notification permission after you enable reminders; reminder state remains local. You can disable notifications in the app or Android settings.
+
+7. Third-party platform services
+Google Play and Android may process installation, purchase, device or platform data independently under their own terms. See Google's Privacy Policy at https://policies.google.com/privacy and Google Play Terms at https://play.google.com/about/play-terms/.
+
+8. Changes and contact
+Before adding online services, advertising or purchases, we will update this policy to reflect the actual SDKs, data collection, use, sharing and available choices. For privacy questions or requests, contact Multiply Studios at multiplystudios.info@gmail.com.
