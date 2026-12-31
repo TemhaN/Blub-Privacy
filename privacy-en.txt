@@ -1,27 +1,32 @@
 Blub.io Privacy Policy
 Multiply Studios
-Last updated: December 28, 2026
+Last updated: January 1, 2027
 
 1. About Blub.io
-Blub.io is a single-player game with computer-controlled opponents. It does not require a separate account, name, email address, phone number, or registration. This policy describes the app's present behavior and the optional online features planned for a future release.
+Blub.io is a single-player game with computer-controlled opponents. No separate game account or registration is required. Ordinary offline versions do not use advertising or billing. Designated monetization test versions include Google's rewarded advertising and Google Play Billing; where configured, Play Games Services v2 provides optional platform sign-in, achievements and rankings. Network access is required for those optional services, not for ordinary gameplay.
 
 2. Local game data
-Campaign progress, coins, crystals, unlocked skins, scores, daily rewards and settings are stored locally on your device. The game uses these records to restore your progress. A diagnostic screen may show your device model, graphics hardware, app/system version and performance metrics. Diagnostics are copied to the clipboard only if you request it; we do not automatically send them to Multiply Studios. The current version does not include an analytics SDK or cloud save service.
+Campaign progress, coins, crystals, unlocked skins, scores, daily rewards and preferences are saved on your device. A diagnostic screen can show device model, graphics hardware, game/system version and performance measurements. These diagnostics are copied to the clipboard only at your request, not automatically sent to Multiply Studios. There is no separate Multiply Studios analytics service, account database or cloud save service for Blub.io.
 
-3. Optional advertisements (planned)
-We plan to offer optional rewarded ads, such as doubling a match reward or claiming a daily reward. Rewarded advertising will be initiated by the player. The current version contains no advertising network: a test-only simulation demonstrates the feature without loading ads or sharing data with advertisers. When a real ad SDK is activated, its provider may process information such as an advertising or app-instance identifier (where permitted), IP address, approximate location derived from IP, device/app information, ad interactions, and diagnostics for ad delivery, measurement, fraud prevention and security. We will identify the provider and update this policy and the Google Play Data safety declaration before enabling real ads. We will request consent when required and configure the SDK appropriately for the declared audience, including children or users of unknown age where applicable. You can continue playing without watching an optional rewarded advertisement.
+3. Optional rewarded advertising
+Monetization test builds include the Google Mobile Ads Next-Gen SDK (AdMob) and request Google's test rewarded ads when you choose a reward. Watching an ad is optional; gameplay does not require it. The advertising SDK may automatically collect and share technical and usage information with Google, including IP address (which can indicate approximate location), app and ad interactions, performance and crash diagnostics, and device or account-related identifiers such as the Android advertising ID and app set ID. Google uses this information to deliver, measure and improve ads, analyze performance and prevent fraud. We do not request your precise location or enable personalized ad targeting in this test build. A non-personalized or test advertisement can still involve SDK data processing. Google describes its handling of advertising data at https://policies.google.com/technologies/ads. The SDK encrypts transmitted user data in transit; Android settings allow you to reset or delete your advertising ID. Before enabling production advertising, we will review consent, privacy choices and the app's declared audience.
 
-4. In-app purchases (planned)
-Optional purchases of virtual coins or crystals are planned through Google Play Billing. No real purchases are available in the current version; displayed package prices are illustrative. When billing is enabled, Google Play will process the payments and provide transaction information necessary to deliver, verify and restore eligible purchases. Multiply Studios will not receive your full payment-card number. Payment processing is subject to Google Play and Google's own privacy policy. Actual localized prices will be shown before a purchase.
+4. Optional in-app purchases
+Monetization test builds use Google Play Billing for optional consumable coin and crystal packs. Where products are available, the game displays localized prices received from Google Play. Google Play handles payment methods and checkout; Multiply Studios does not receive full payment card details. The app receives purchase information needed to validate eligibility and grant the selected pack, including product identifier, purchase state and token/signature. The app verifies the signed receipt locally, saves a hash of the receipt token and the awarded currency on-device to prevent duplicate grants, and confirms consumption through Google Play. There is no separate developer transaction server. Licensed testers should select Google's test payment methods; other accounts may be charged if real checkout is available. See Google's Privacy Policy and Google Play Terms below.
 
-5. Data retention and controls
-Local game data remains on your device until you clear app data or uninstall the app. Android may restore data from its own backup if permitted by your device settings. You can export a local progress backup to the clipboard, restore it, or reset progress from Settings. A backup contains game data/settings, not account credentials; the app does not upload it to a server. If you choose to share it through another app, that app's policy applies. We do not operate a separate Blub.io account database in the current version.
+5. Google Play Games Services
+Where a test build is configured for Play Games Services, Google can authenticate the player in the background. If authenticated, the game sends qualifying achievement unlocks and arena/survival match scores to Google. Google associates this information with the player’s Play Games identity and may display it on leaderboards according to their privacy settings. Authentication and platform records are managed by Google; Blub does not use Play Games identity for advertising and does not store a separate account or upload inventory, wallet, receipts or save files to Play Games. The game remains playable without sign-in. Play Games account and visibility settings are managed through Google.
 
-6. Notifications
-If your version includes local reminders, notifications are optional. The game may request Android notification permission after you enable reminders; reminder state remains local. You can disable notifications in the app or Android settings.
+6. Data retention and user controls
+Game data and local receipt hashes remain on your device until application data is cleared or the app is uninstalled. You can export game progress to the clipboard, restore it, or reset progress in Settings. The receipt hash ledger is retained during an in-game reset or backup restore to avoid repeated grants. A progress backup contains game data, not payment credentials, and is not uploaded to our server. Consumable balances cannot automatically be restored from Google Play after local data is lost, and resetting progress can remove them. Android's own backup/restore behavior depends on device settings. Google retains and handles its own service data under its privacy policy. You can manage advertising identifiers in Android settings and contact Google regarding data it processes.
 
-7. Third-party platform services
-Google Play and Android may process installation, purchase, device or platform data independently under their own terms. See Google's Privacy Policy at https://policies.google.com/privacy and Google Play Terms at https://play.google.com/about/play-terms/.
+7. Notifications
+If your build includes local reminders, they are optional. Android may request notification permission after you enable reminders. Reminder state stays on the device; you can disable it in the app or Android settings.
 
-8. Changes and contact
-Before adding online services, advertising or purchases, we will update this policy to reflect the actual SDKs, data collection, use, sharing and available choices. For privacy questions or requests, contact Multiply Studios at multiplystudios.info@gmail.com.
+8. Third-party services
+Google Play, Android and Google's SDKs may process information independently under Google's Privacy Policy: https://policies.google.com/privacy. Google Play Terms: https://play.google.com/about/play-terms/. For SDK data disclosures, see https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure.
+
+9. Changes and contact
+We will update this policy as the actual features and data practices change. For privacy questions or requests, contact Multiply Studios at multiplystudios.info@gmail.com.
+
+Public policy: https://temhan.github.io/Blub-Privacy/
