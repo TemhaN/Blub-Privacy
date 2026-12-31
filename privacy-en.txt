@@ -5,6 +5,8 @@ Last updated: January 1, 2027
 1. About Blub.io
 Blub.io is a single-player game with computer-controlled opponents. No separate game account or registration is required. Ordinary offline versions do not use advertising or billing. Designated monetization test versions include Google's rewarded advertising and Google Play Billing; where configured, Play Games Services v2 provides optional platform sign-in, achievements and rankings. Network access is required for those optional services, not for ordinary gameplay.
 
+Age selection and offline access. The game asks for age using a neutral age selector before activating optional online services. The exact age and date of birth are not stored or transmitted. The app stores only a local access mode (restricted or adult) separately from game progress. In this test version, users under 18 can play offline without advertising, Play Billing or Play Games Services. These services remain disabled until an adult selection is recorded; missing, invalid or unreadable age-mode data leaves them disabled. The selection is required before entering a monetization test version, but does not require creating an account.
+
 2. Local game data
 Campaign progress, coins, crystals, unlocked skins, scores, daily rewards and preferences are saved on your device. A diagnostic screen can show device model, graphics hardware, game/system version and performance measurements. These diagnostics are copied to the clipboard only at your request, not automatically sent to Multiply Studios. There is no separate Multiply Studios analytics service, account database or cloud save service for Blub.io.
 
